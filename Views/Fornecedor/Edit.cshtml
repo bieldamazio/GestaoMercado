@@ -1,0 +1,21 @@
+﻿@model Fornecedor
+
+<h1>Alterar fornecedor</h1>
+
+<br />
+
+<div>
+	<form asp-action="Edit" method="post">
+		<div class="form-group">
+			<label asp-for="Nome" class="control-label"></label>
+			<input asp-for="Nome" class="form-control" />
+			<span asp-validation-for="Nome" class="text-danger" role="alert"></span>
+
+			<label asp-for="Telefone" class="control-label"></label>
+			<input asp-for="Telefone" class="form-control" />
+			<span asp-validation-for="Telefone" class="text-danger" role="alert"></span>
+		</div>
+		<button type="submit" class="btn btn-primary">Salvar</button>
+		<a asp-action="Index" class="btn btn-secondary">Voltar</a>
+	</form>
+</div>

@@ -1,0 +1,28 @@
+﻿@model IEnumerable<GestaoMercado.Models.Categoria>;
+
+<h2>Categorias</h2>
+<a asp-action="Create" class="btn btn-success">Nova categoria</a>
+
+<br />
+
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>@Html.DisplayNameFor(Model => Model.Id)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Nome)</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var item in Model)
+		{
+			<tr>
+				<td>@item.Id</td>
+				<td>@item.Nome</td>
+				<td>
+					<a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-success">Editar</a>
+					<a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Deletar</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>
